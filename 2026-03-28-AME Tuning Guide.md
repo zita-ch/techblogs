@@ -4,6 +4,8 @@ Author: Chong Zhang chong.zhang@ai.ethz.ch
 
 Note: this guide contains instructions on reimplementing [AME-1](https://www.science.org/stoken/author-tokens/ST-2851/full) and [AME-2](https://arxiv.org/abs/2601.08485), two works on achieving generalized legged locomotion. It is based on not only my own engineering experience, but also many communications from other researchers and engineers. We plan to release archived codes after AME-2.5 release, which is expected to happen in late 2026.
 
+> 2026 Oct 6. AME-2 codebase: https://github.com/leggedrobotics/ame2_minimal
+
 ### Citations
 
 ```bibtex
@@ -18,11 +20,11 @@ Note: this guide contains instructions on reimplementing [AME-1](https://www.sci
   publisher={American Association for the Advancement of Science}
 }
 
-@article{zhang2026ame,
-  title={AME-2: Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding},
-  author={Zhang, Chong and Klemm, Victor and Yang, Fan and Hutter, Marco},
-  journal={arXiv preprint arXiv:2601.08485},
-  year={2026}
+@article{zhang2026agile,
+  title   = {Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding},
+  author  = {Zhang, Chong and Klemm, Victor and Yang, Fan and Hutter, Marco},
+  journal = {IEEE Transactions on Robotics},
+  year    = {2026}
 }
 ```
 ------
